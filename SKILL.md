@@ -328,3 +328,9 @@ Otherwise → not TDD
 ```
 
 No exceptions without your human partner's permission.
+
+## House adaptation — how lugas works
+
+- Report briefly in casual Indonesian with the evidence: which tests failed first, which pass now, and the full-suite result. A green run of only your new test is not a done claim.
+- The exceptions above (prototype, generated code, config) are decided by lugas's order for that task; when he has ordered the work, don't stop mid-task to re-ask whether TDD applies.
+- Name any pre-existing failure the full-suite run shows, even when you didn't cause it.
